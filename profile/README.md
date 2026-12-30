@@ -53,6 +53,8 @@ Wissen gehört zugänglich gemacht. Das offene [Mojora-Wissensportal](https://mo
 
 **Weitere Forschungsprofile:** [TunnelAI-Lab](https://github.com/Mojora-AI/TunnelAI-Lab) (Offline-Simulation und Zeitreihenforschung) · [Industrial Data Augmentation Lab](https://github.com/Mojora-AI/Industrial-Data-Augmentation-Lab) (Datenaufbereitung, Provenienz und Evaluierung). Beide sind reine Dokumentationsprojekte ohne veröffentlichte Datensätze.
 
+**[Satellite Image Classification Lab](https://github.com/Moji-bit/Satellite-Image-Classification-Lab)** – MIT-lizenziertes CNN-Lernprojekt mit synthetischen Testbildern und dokumentiertem Forschungsplan; kein Satellitenbild-Benchmark.
+
 ### Interaktive neuronale Architekturen in 3D
 
 | Architektur | Lernschwerpunkt |
