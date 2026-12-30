@@ -1,0 +1,77 @@
+<div align="center">
+
+[![Mojora AI – Intelligente KI- und IT-Lösungen für Unternehmen](https://mojora.ai/media/assets/mojora-og-cover.jpg)](https://mojora.ai)
+
+# Mojora AI
+### Wir intelligentisieren die Arbeitswelt.
+
+**Applied AI · Software Engineering · Knowledge Systems**
+
+KI- und IT-Lösungen aus Salzburg für Unternehmen im deutschsprachigen Raum.
+
+[Website](https://mojora.ai) · [Kontakt](https://mojora.ai/kontakt) · [LinkedIn](https://www.linkedin.com/company/mojora.ai/) · [YouTube](https://www.youtube.com/@mojoraai)
+
+</div>
+
+## Technologie, die unsere Welt versteht
+
+Mojora AI verbindet angewandte KI-Forschung, Softwareentwicklung und betriebliche Praxis. Wir entwickeln Anwendungen, die vorhandene Prozesse und Daten verstehen, Menschen entlasten und Entscheidungen nachvollziehbar machen.
+
+Unsere Entwicklungsprinzipien: lokale Verarbeitung, wo sie sinnvoll ist; nachvollziehbare Quellen statt unbelegter Antworten; klare menschliche Freigaben; und realistische Tests vor dem Einsatz.
+
+## Software und Entwicklungsprojekte
+
+| Projekt | Was es leistet |
+| :--- | :--- |
+| [**KI-Assistent**](https://mojora.ai/mojora-assistant) | Unternehmenswissen, E-Mails und Aufgaben in einem Arbeitsbereich. |
+| [**DipiCloud**](https://mojora.ai/projekte/dipicloud) | Dokumenten- und Wissensmanagement mit KI-Assistent, Retrieval und nachvollziehbaren Fundstellen. |
+| [**zamm**](https://mojora.ai/projekte/zamm) | Rechnungen, Belege, Einnahmen und Ausgaben sowie Liquidität für kleine Betriebe organisieren. |
+| [**Anbot**](https://mojora.ai/projekte/anbot) | Ausschreibungen und Angebote strukturieren, Leistungsverzeichnisse verarbeiten und Abgabefristen verfolgen. |
+| [**Voltos**](https://mojora.ai/projekte/voltos) | Forschungsprojekt für interaktives Lernen, elektrotechnische Berechnungen und technische Visualisierung. |
+| [**Protokolle**](https://mojora.ai/projekte/mojora-ai-protocol) | Transkription und strukturierte Besprechungsdokumentation mit Entscheidungen und Aufgaben. |
+| [**GriasDi**](https://mojora.ai/projekte/griasdi) | Digitale Gästeassistenz und Backoffice-Unterstützung für Hotellerie und Gastronomie. |
+
+> Diese Übersicht stellt unsere Produkte und Entwicklungsprojekte vor. Der proprietäre Quellcode, interne Entwicklungsunterlagen und Kundendaten sind nicht öffentlich. Informationen zu Verfügbarkeit und Einsatzmöglichkeiten finden Sie auf den verlinkten Produktseiten.
+
+## KI verstehen · AI Learning & Research
+
+Wissen gehört zugänglich gemacht. Das offene [Mojora-Wissensportal](https://mojora.ai/wissen) richtet sich an Studierende, Entwicklerinnen und Entwickler sowie Menschen, die KI technisch einordnen wollen. Es verbindet Grundlagen, Modellarchitekturen, praktische Beispiele, Grenzen und weiterführende Quellen.
+
+### Interaktive neuronale Architekturen in 3D
+
+| Architektur | Lernschwerpunkt |
+| :--- | :--- |
+| [Neuronales Netz / MLP](https://mojora.ai/wissen/ki-architekturen-3d/neuronales-netz) | Neuronen, Gewichte, Aktivierungsfunktionen und Schichten |
+| [CNN](https://mojora.ai/wissen/ki-architekturen-3d/cnn) | Faltung, Merkmalsextraktion und Bildverarbeitung |
+| [RNN](https://mojora.ai/wissen/ki-architekturen-3d/rnn) | Zeitliche Verarbeitung und rekurrenter Zustand |
+| [LSTM](https://mojora.ai/wissen/ki-architekturen-3d/lstm) | Gedächtniszelle und Gate-Mechanismen |
+| [Transformer](https://mojora.ai/wissen/ki-architekturen-3d) | Token, Embeddings, Self-Attention und architektonischer Datenfluss |
+| [xLSTM – Forschungsbeitrag](https://mojora.ai/wissen/aktuell/wissensbeitrag-xlstm-das-lstm-neu-gedacht) | Weiterentwicklung der LSTM-Architektur durch sLSTM und mLSTM |
+
+Die Visualisierungen sind didaktische Modelle, keine Benchmarks oder vollständigen Modellimplementierungen. Weiterführend: [Geschichte der KI](https://mojora.ai/wissen/geschichte-der-ki) · [KI in der Praxis](https://mojora.ai/wissen/praxis) · [Generative Websites](https://mojora.ai/it-dienstleistungen/webentwicklung).
+
+## Unsere Leistungen
+
+- Individuelle Softwareentwicklung und generative Websites
+- Lokal betriebene KI-Lösungen, Prozessautomatisierung und IT-Infrastruktur
+- Microsoft 365, SharePoint und Cloud-Migration
+- Intelligente Besprechungsräume, KI-Schulungen und SEO & AI Search
+
+## Mojora AI kennenlernen
+
+| [**Über uns**](https://youtu.be/wvSzTx48phg) | [**KI für Führungskräfte**](https://youtu.be/eTNJ4M7bPvY) | [**IT-Infrastruktur**](https://youtu.be/DAi3GTfkkes) |
+| :---: | :---: | :---: |
+| [![Imagefilm ansehen](https://i.ytimg.com/vi/wvSzTx48phg/hqdefault.jpg)](https://youtu.be/wvSzTx48phg) | [![Schulung ansehen](https://i.ytimg.com/vi/eTNJ4M7bPvY/hqdefault.jpg)](https://youtu.be/eTNJ4M7bPvY) | [![Leistungsfilm ansehen](https://i.ytimg.com/vi/DAi3GTfkkes/hqdefault.jpg)](https://youtu.be/DAi3GTfkkes) |
+
+Weitere Produktvorstellungen und Praxisbeispiele finden Sie auf unserem [YouTube-Kanal](https://www.youtube.com/@mojoraai).
+
+## Kontakt
+
+**Mojora AI · Salzburg, Österreich**  
+[mojora.ai](https://mojora.ai) · [office@mojora.ai](mailto:office@mojora.ai) · [Kontaktformular](https://mojora.ai/kontakt)
+
+*Technologie entfaltet ihren Wert, wenn sie unsere Welt versteht.*
+
+---
+
+**For international visitors:** Mojora AI develops applied AI and IT solutions, knowledge systems, software and educational resources in Salzburg, Austria. Explore our projects and interactive neural-network explanations through the links above. Product source code is maintained in private repositories. Contact us at [office@mojora.ai](mailto:office@mojora.ai).
