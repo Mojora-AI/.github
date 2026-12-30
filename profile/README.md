@@ -51,6 +51,8 @@ Unsere Entwicklungsprinzipien: lokale Verarbeitung, wo sie sinnvoll ist; nachvol
 
 Wissen gehört zugänglich gemacht. Das offene [Mojora-Wissensportal](https://mojora.ai/wissen) richtet sich an Studierende, Entwicklerinnen und Entwickler sowie Menschen, die KI technisch einordnen wollen. Es verbindet Grundlagen, Modellarchitekturen, praktische Beispiele, Grenzen und weiterführende Quellen.
 
+**Weitere Forschungsprofile:** [TunnelAI-Lab](https://github.com/Mojora-AI/TunnelAI-Lab) (Offline-Simulation und Zeitreihenforschung) · [Industrial Data Augmentation Lab](https://github.com/Mojora-AI/Industrial-Data-Augmentation-Lab) (Datenaufbereitung, Provenienz und Evaluierung). Beide sind reine Dokumentationsprojekte ohne veröffentlichte Datensätze.
+
 ### Interaktive neuronale Architekturen in 3D
 
 | Architektur | Lernschwerpunkt |
