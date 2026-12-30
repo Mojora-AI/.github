@@ -58,6 +58,18 @@ Wissen gehört zugänglich gemacht. Das offene [Mojora-Wissensportal](https://mo
 
 Die Visualisierungen sind didaktische Modelle, keine Benchmarks oder vollständigen Modellimplementierungen. Weiterführend: [Geschichte der KI](https://mojora.ai/wissen/geschichte-der-ki) · [KI in der Praxis](https://mojora.ai/wissen/praxis) · [Generative Websites](https://mojora.ai/it-dienstleistungen/webentwicklung).
 
+## Technische Dokumentation · Explore the engineering
+
+Für Entwickler, Studierende und technisch interessierte Unternehmen haben wir drei vertiefende, öffentlich lesbare Bereiche aufgebaut:
+
+| Dokumentation | Inhalt |
+| :--- | :--- |
+| [**Softwareportfolio**](https://github.com/Mojora-AI/.github/blob/main/docs/portfolio.md) | Sieben Projektprofile mit konkreten Anwendungsbeispielen und technischen Schwerpunkten |
+| [**Engineering Notes**](https://github.com/Mojora-AI/.github/blob/main/docs/engineering.md) | Referenzarchitekturen für dokumentengestützte KI, Sprachverarbeitung, regelbasierte Geschäftsprozesse und Evaluation |
+| [**AI Learning**](https://github.com/Mojora-AI/.github/blob/main/docs/ai-learning.md) | Neuronale Netze, Attention-Formel, interaktive 3D-Modelle, Übungen und wissenschaftliche Quellen |
+
+Unsere öffentlichen Erläuterungen trennen didaktische Modelle, Forschungsliteratur und Produktbeschreibung. Sie sind keine Behauptung über unveröffentlichte Ergebnisse oder Zugriff auf proprietäre Implementierungen.
+
 ## Unsere Leistungen
 
 - Individuelle Softwareentwicklung und generative Websites
