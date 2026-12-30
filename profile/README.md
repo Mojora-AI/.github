@@ -32,6 +32,10 @@ Unsere Entwicklungsprinzipien: lokale Verarbeitung, wo sie sinnvoll ist; nachvol
 | [**GriasDi**](https://mojora.ai/projekte/griasdi) | Digitale Gästeassistenz und Backoffice-Unterstützung für Hotellerie und Gastronomie. |
 | [**DataAgent**](https://github.com/Mojora-AI/DataAgent) | Quellenbezogene Aufbereitung von Fine-Tuning-Datensätzen mit technischen Qualitätsprüfungen und fachlicher Freigabe. |
 | [**Mojora Web Experience (Legacy Edition)**](https://github.com/Mojora-AI/Mojora-Web-Experience) | Historische Webplattform: Architektur, Technik und Entwicklungsgeschichte; nicht die aktuelle Website. |
+| [**Mojora File**](https://github.com/Mojora-AI/Mojora-File) | Quellcode-Patch auf FileX-Basis mit MIT-Lizenz und nachvollziehbaren Integritätsänderungen. |
+| [**Mojora Learn**](https://github.com/Mojora-AI/Mojora-Learn) | Interaktive KI-Lernanwendung mit 113 Folien und lokalen Übungen; historische Lehrdemo. |
+| [**Mojora Code**](https://github.com/Mojora-AI/Mojora-Code) | Historische Architekturstudie zu KI-gestützter Softwareentwicklung und Agentenorchestrierung. |
+| [**MailFlow**](https://github.com/Mojora-AI/MailFlow) | Technische Projektstudie zu teilautomatisierter Mail- und Dokumentenprüfung. |
 
 > Diese Übersicht stellt unsere Produkte und Entwicklungsprojekte vor. Der proprietäre Quellcode, interne Entwicklungsunterlagen und Kundendaten sind nicht öffentlich. Informationen zu Verfügbarkeit und Einsatzmöglichkeiten finden Sie auf den verlinkten Produktseiten.
 
