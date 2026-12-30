@@ -33,6 +33,14 @@ Unsere Entwicklungsprinzipien: lokale Verarbeitung, wo sie sinnvoll ist; nachvol
 
 > Diese Übersicht stellt unsere Produkte und Entwicklungsprojekte vor. Der proprietäre Quellcode, interne Entwicklungsunterlagen und Kundendaten sind nicht öffentlich. Informationen zu Verfügbarkeit und Einsatzmöglichkeiten finden Sie auf den verlinkten Produktseiten.
 
+### Produktvorstellungen
+
+| [**KI-Assistent**](https://youtu.be/RvRGMJqJMos) | [**DipiCloud**](https://youtu.be/nXH-L7PR0Pg) | [**GriasDi**](https://youtu.be/nWmudy8JyNY) |
+| :---: | :---: | :---: |
+| [![KI-Assistent – Produktfilm](https://i.ytimg.com/vi/RvRGMJqJMos/hqdefault.jpg)](https://youtu.be/RvRGMJqJMos) | [![DipiCloud – Produktfilm](https://i.ytimg.com/vi/nXH-L7PR0Pg/hqdefault.jpg)](https://youtu.be/nXH-L7PR0Pg) | [![GriasDi – Produktfilm](https://i.ytimg.com/vi/nWmudy8JyNY/hqdefault.jpg)](https://youtu.be/nWmudy8JyNY) |
+
+[Generative Websites – Konzept und Praxis (3:51)](https://youtu.be/HOkibsGY1ec) · [Individuelle Softwareentwicklung (2:57)](https://youtu.be/tQjQSOA1Rgs) · [Intelligente Meetingräume (3:58)](https://youtu.be/iEUydy3Hl5s)
+
 ## KI verstehen · AI Learning & Research
 
 Wissen gehört zugänglich gemacht. Das offene [Mojora-Wissensportal](https://mojora.ai/wissen) richtet sich an Studierende, Entwicklerinnen und Entwickler sowie Menschen, die KI technisch einordnen wollen. Es verbindet Grundlagen, Modellarchitekturen, praktische Beispiele, Grenzen und weiterführende Quellen.
