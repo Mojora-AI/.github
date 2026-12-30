@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Mojora AI – Intelligente KI- und IT-Lösungen für Unternehmen](https://mojora.ai/media/assets/mojora-og-cover.jpg)](https://mojora.ai)
+[![Mojora AI – Intelligente KI- und IT-Lösungen für Unternehmen](https://raw.githubusercontent.com/Mojora-AI/.github/main/profile/mojora-ai-banner.jpg)](https://mojora.ai)
 
 # Mojora AI
 ### Wir intelligentisieren die Arbeitswelt.
