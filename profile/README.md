@@ -31,6 +31,7 @@ Unsere Entwicklungsprinzipien: lokale Verarbeitung, wo sie sinnvoll ist; nachvol
 | [**Protokolle**](https://mojora.ai/projekte/mojora-ai-protocol) | Transkription und strukturierte Besprechungsdokumentation mit Entscheidungen und Aufgaben. |
 | [**GriasDi**](https://mojora.ai/projekte/griasdi) | Digitale Gästeassistenz und Backoffice-Unterstützung für Hotellerie und Gastronomie. |
 | [**DataAgent**](https://github.com/Mojora-AI/DataAgent) | Quellenbezogene Aufbereitung von Fine-Tuning-Datensätzen mit technischen Qualitätsprüfungen und fachlicher Freigabe. |
+| [**Mojora Web Experience (Legacy Edition)**](https://github.com/Mojora-AI/Mojora-Web-Experience) | Historische Webplattform: Architektur, Technik und Entwicklungsgeschichte; nicht die aktuelle Website. |
 
 > Diese Übersicht stellt unsere Produkte und Entwicklungsprojekte vor. Der proprietäre Quellcode, interne Entwicklungsunterlagen und Kundendaten sind nicht öffentlich. Informationen zu Verfügbarkeit und Einsatzmöglichkeiten finden Sie auf den verlinkten Produktseiten.
 
